@@ -16,7 +16,6 @@ export default function App() {
           <Route path="/search" element={<div className="container" style={{ padding: '40px 0' }}>Trang Tìm kiếm (Đang cập nhật)</div>} />
           <Route path="/products/:id" element={<div className="container" style={{ padding: '40px 0' }}>Trang Chi tiết sản phẩm (Đang cập nhật)</div>} />
           <Route path="*" element={<div className="container" style={{ padding: '60px 0', textAlign: 'center' }}>404 - Trang không tồn tại</div>} />
-
         </Routes>
       </main>
       <Footer />
